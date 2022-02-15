@@ -1,0 +1,2 @@
+'[IBWIS Mart](http://ibwisglobalfranchise.com/)' franchise launched in December 2020 with the vision to create business opportunities for small, medium, and large investors. [Company](http://ibwisglobalfranchise.com/) planning to operate 1000 stores across Kerala. For starting an Ibwis mart you require space between 1200 - 2100 square feet in a residential or commercial area.
+![vdo](https://grgh4b7jnk.tumblr.com/post/676245169297833984/our-new-store-at-kollam-opening-ceremony)
